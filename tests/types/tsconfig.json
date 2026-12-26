@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "jsx": "react-jsx",
+    "types": [],
+    "strict": true,
+    "noEmit": true,
+    "noUncheckedSideEffectImports": true,
+    "skipLibCheck": false
+  },
+  "files": ["consumer.tsx"],
+  "include": ["../../dist/lib/**/*.d.ts", "../../dist/assets/**/*.d.ts"]
+}

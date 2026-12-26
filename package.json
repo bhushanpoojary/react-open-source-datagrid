@@ -49,10 +49,11 @@
     "url": "https://github.com/sponsors/bhushanpoojary"
   },
   "scripts": {
-    "build:lib": "tsup src/index.ts --format cjs,esm --out-dir dist/lib --clean && tsc -p tsconfig.build.json",
+    "build:lib": "tsup src/index.ts --format cjs,esm --out-dir dist/lib --clean && tsc -p tsconfig.build.json && node ./scripts/fix-declaration-imports.cjs",
     "build": "npm run build:lib",
     "lint": "eslint .",
     "test": "vitest run",
+    "test:types": "npm run build && node ./scripts/test-package-types.cjs",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "postbuild": "node ./scripts/generate-types-entry.cjs",

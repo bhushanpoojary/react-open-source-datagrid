@@ -64,6 +64,7 @@ First off, thank you for considering contributing to React DataGrid! It's people
 - Add tests for new features
 - Update tests when modifying existing features
 - Run the full test suite before submitting a PR
+- Run `npm run test:types` to build and check package declarations with Node16, NodeNext, and bundler resolution
 
 ## 📖 Documentation
 
