@@ -66,6 +66,10 @@ First off, thank you for considering contributing to React DataGrid! It's people
 - Run the full test suite before submitting a PR
 - Run `npm run test:types` to build and check package declarations with Node16, NodeNext, and bundler resolution
 
+If a release fails before npm publication after its version tag has been pushed,
+run the Release workflow manually on `main` with the existing tag as its `tag`
+input. This publishes that tagged version without creating another version bump.
+
 ## 📖 Documentation
 
 - Update the README.md if you change functionality
